@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAD Design - Engineering & Design Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>GAD Design</h1>
+        <p>Expert General Arrangement Drawings and Design Calculations</p>
+    </header>
+    
+    <main>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Welcome to GAD Design. We specialize in creating precise General Arrangement Drawings (GADs) for engineering projects. Use our built-in calculator below for quick design computations.</p>
+        </section>
+        
+        <section id="calculator">
+            <h2>Design Calculator</h2>
+            <p>Calculate area or volume for your designs (e.g., for layouts or materials).</p>
+            <form id="calc-form">
+                <label for="length">Length (m):</label>
+                <input type="number" id="length" step="0.01" required>
+                
+                <label for="width">Width (m):</label>
+                <input type="number" id="width" step="0.01" required>
+                
+                <label for="height">Height (m, optional for volume):</label>
+                <input type="number" id="height" step="0.01">
+                
+                <button type="button" id="calc-area">Calculate Area</button>
+                <button type="button" id="calc-volume">Calculate Volume</button>
+            </form>
+            <p id="result"></p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 GAD Design. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
